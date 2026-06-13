@@ -1,0 +1,19 @@
+{
+  "candidateId": "e6a3c5f4-bf1c-4127-964c-ef4cdf239c07",
+  "projectId": "routine-91ff6f6d-2a32-475f-a9d7-4b1bc9f3f13b",
+  "runId": "01d661f9-1480-4705-975c-a759c2943fb4",
+  "conversationId": "routine-conv-7d43caaf-db72-43a7-a41f-5412d08b16b5",
+  "provenance": {
+    "summary": "Detected from design-system-proposal.md after a successful run.",
+    "detectedAt": 1781339719696
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "design-system-proposal.md",
+      "label": "design-system-proposal.md",
+      "size": 5744,
+      "copied": true
+    }
+  ]
+}
