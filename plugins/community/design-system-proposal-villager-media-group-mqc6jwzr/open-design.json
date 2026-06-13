@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "design-system-proposal-villager-media-group-mqc6jwzr",
+  "title": "Design System Proposal — Villager Media Group",
+  "version": "0.1.0",
+  "description": "> Automation: extract-design-system > Source URL: https://www.thevillager.today/ > Extracted: 2026-06-13 > Review policy: REQUIRED before applying to any skill, memory, or automation",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
