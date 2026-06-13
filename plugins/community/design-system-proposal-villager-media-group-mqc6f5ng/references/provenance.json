@@ -1,0 +1,89 @@
+{
+  "candidateId": "0438e769-c006-44e9-a88f-24ced89439dc",
+  "projectId": "routine-91ff6f6d-2a32-475f-a9d7-4b1bc9f3f13b",
+  "runId": "2753083b-f255-4322-833d-2259b0a13d5e",
+  "conversationId": "routine-conv-7d43caaf-db72-43a7-a41f-5412d08b16b5",
+  "provenance": {
+    "summary": "Detected from design-system-proposal.md, plugin-source/design-system-proposal-villager-media-group-mqc5tdt5/references/source-1-design-system-proposal.md, plugin-source/design-system-proposal-villager-media-group-mqc5tdt5/SKILL.md, plugin-source/design-system-proposal-villager-media-group-mqc5tdbj/references/source-1-design-system-proposal.md, plugin-source/design-system-proposal-villager-media-group-mqc5tdbj/SKILL.md, plugin-source/design-system-proposal-villager-media-group-mqc5tcpi/references/source-1-design-system-proposal.md, plugin-source/design-system-proposal-villager-media-group-mqc5tcpi/SKILL.md, plugin-source/design-system-proposal-villager-media-group-mqc5szu4/references/source-1-design-system-proposal.md, plugin-source/design-system-proposal-villager-media-group-mqc5szu4/SKILL.md, plugin-source/design-system-proposal-villager-media-group-mqc438ga/references/source-1-design-system-proposal.md, plugin-source/design-system-proposal-villager-media-group-mqc438ga/SKILL.md after a successful run.",
+    "detectedAt": 1781343467002
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "design-system-proposal.md",
+      "label": "design-system-proposal.md",
+      "size": 5744,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/design-system-proposal-villager-media-group-mqc5tdt5/references/source-1-design-system-proposal.md",
+      "label": "plugin-source/design-system-proposal-villager-media-group-mqc5tdt5/references/source-1-design-system-proposal.md",
+      "size": 5744,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/design-system-proposal-villager-media-group-mqc5tdt5/SKILL.md",
+      "label": "plugin-source/design-system-proposal-villager-media-group-mqc5tdt5/SKILL.md",
+      "size": 5839,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/design-system-proposal-villager-media-group-mqc5tdbj/references/source-1-design-system-proposal.md",
+      "label": "plugin-source/design-system-proposal-villager-media-group-mqc5tdbj/references/source-1-design-system-proposal.md",
+      "size": 5744,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/design-system-proposal-villager-media-group-mqc5tdbj/SKILL.md",
+      "label": "plugin-source/design-system-proposal-villager-media-group-mqc5tdbj/SKILL.md",
+      "size": 5839,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/design-system-proposal-villager-media-group-mqc5tcpi/references/source-1-design-system-proposal.md",
+      "label": "plugin-source/design-system-proposal-villager-media-group-mqc5tcpi/references/source-1-design-system-proposal.md",
+      "size": 5744,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/design-system-proposal-villager-media-group-mqc5tcpi/SKILL.md",
+      "label": "plugin-source/design-system-proposal-villager-media-group-mqc5tcpi/SKILL.md",
+      "size": 5839,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/design-system-proposal-villager-media-group-mqc5szu4/references/source-1-design-system-proposal.md",
+      "label": "plugin-source/design-system-proposal-villager-media-group-mqc5szu4/references/source-1-design-system-proposal.md",
+      "size": 5744,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/design-system-proposal-villager-media-group-mqc5szu4/SKILL.md",
+      "label": "plugin-source/design-system-proposal-villager-media-group-mqc5szu4/SKILL.md",
+      "size": 5839,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/design-system-proposal-villager-media-group-mqc438ga/references/source-1-design-system-proposal.md",
+      "label": "plugin-source/design-system-proposal-villager-media-group-mqc438ga/references/source-1-design-system-proposal.md",
+      "size": 5744,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/design-system-proposal-villager-media-group-mqc438ga/SKILL.md",
+      "label": "plugin-source/design-system-proposal-villager-media-group-mqc438ga/SKILL.md",
+      "size": 5839,
+      "copied": true
+    }
+  ]
+}
